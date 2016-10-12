@@ -4,4 +4,3 @@
 3. Add option to reopen last closed tab.
 4. Make youtube video.
 5. Upload to chrome store.
-6. 
