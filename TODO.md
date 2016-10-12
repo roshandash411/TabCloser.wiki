@@ -1,4 +1,3 @@
-# **To-Do**
 ***
 1. Add menu to close tabs to the right, left, duplicates.
 2. Add menu to select between single option vs various options.
